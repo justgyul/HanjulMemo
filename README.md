@@ -6,7 +6,7 @@
 
 ![왼쪽부터 메모 화면, 메모 쓰기, 홈 화면 위젯](card.png)
 
-**받기:** [HanjulMemo-v1.0.0.apk](https://github.com/justgyul/HanjulMemo/releases/download/v1.0.0/HanjulMemo-v1.0.0.apk) (약 2.4MB)
+**받기:** [HanjulMemo-v1.0.1.apk](https://github.com/justgyul/HanjulMemo/releases/download/v1.0.1/HanjulMemo-v1.0.1.apk) (약 2.4MB)
 
 > [!WARNING]
 > 메모는 휴대폰 안에만 저장돼요. **앱을 지우거나 휴대폰을 바꾸면 메모가 사라지고** 되살릴 수 없어요.
@@ -55,7 +55,7 @@
 
 설정에서 켜면 쓸 수 있어요. 처음에는 꺼져 있어요.
 
-- **캘린더에 자동 등록:** 새로 쓰거나 고친 메모를 휴대폰 캘린더에도 적어요.
+- **캘린더에 자동 등록:** 새로 쓰거나 고친 메모를 휴대폰 캘린더에도 적어요. 메모를 보관해도 일정은 그대로 있고, 완전히 지울 때는 캘린더에서도 지울지 고를 수 있어요.
 - **캘린더 일정 가져오기:** 고른 캘린더에서 오늘부터 30일 안의 일정을 메모로 가져와요.
 
 ### 앱을 열지 않고 쓰기
